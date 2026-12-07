@@ -31,7 +31,7 @@ export const Projects = () => {
       imgPath: notTodo,
       gitLink: "https://github.com/yadin-nou/api",
       proLink: "https://full-stack-development-mern-r34r.onrender.com/",
-      title: "NOT To List",
+      title: "NOT To Do List",
       description: "HTML, CSS, Javascript,React JS, Node and express.js",
     },
 
